@@ -15,6 +15,25 @@ StepSparc helps school students understand concepts, clear doubts anytime, and p
 - **Progress Tracking:** Clear chapter-by-chapter readiness so students know what to revise next.
 - **Parent & Teacher Views:** Privacy-preserving progress summaries for parents (study activity, marks, and chapter readiness—without exposing doubts, chats, or photos) and class-level insights for teachers.
 
+## Screenshots
+
+### Home (Light & Dark Mode)
+![Home screen in light mode](assets/home-light.png)
+![Home screen in dark mode](assets/home-dark.png)
+
+### Chapter Lessons
+![Chapter lessons view](assets/learn-chapter.png)
+
+### Voice Call
+![Voice call screen](assets/voice-call.png)
+
+### Interactive Document Lesson
+![Interactive document lesson with live board annotations](assets/document-lesson.png)
+
+### Practice & Sheets
+![Practice sheet builder](assets/practice-builder.png)
+![Practice sheet view](assets/practice-sheet.png)
+
 ---
 
 *This repository is a product showcase. Application source code and internal components are maintained privately.*
