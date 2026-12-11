@@ -3,7 +3,9 @@
 **Voice and text tutor for Classes 6 to 9 (Maths & Science) in English and Hindi.**
 
 - **Live App:** https://stepsparc.iitd.ac.in
-- **Demo Video:** [Watch Demo Video](assets/demo.mp4)
+- **Demo Video:** [Watch Demo Video](https://drive.google.com/file/d/1yQPfp0uLzIvquW17A6_H2PvlLeLeoDdn/view?usp=sharing)
+
+[![Watch StepSparc Demo Video](assets/demo-thumbnail.png)](https://drive.google.com/file/d/1yQPfp0uLzIvquW17A6_H2PvlLeLeoDdn/view?usp=sharing)
 
 ## Overview
 
